@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#111311">
+<meta name="theme-color" content="#f4f0e6">
 <meta name="description" content="CENTRAL 3030 — música, cultura e conexão. Fã-clube independente dedicado à banda 3030.">
 <title>CENTRAL 3030 — Universo 3030</title>
 <style>
@@ -29,6 +29,67 @@
 @media(max-width:760px){.challenge-grid{grid-template-columns:1fr}.challenge-side{min-height:260px}}
 .footer{padding:40px 0 55px;border-top:1px solid var(--line)}.footer-grid{display:flex;justify-content:space-between;gap:20px;align-items:start}.footer p{font-size:12px;color:var(--muted);max-width:440px;line-height:1.7}.legal{font:10px 'DM Mono';color:#77796e;text-transform:uppercase;letter-spacing:.08em}
 @media(max-width:760px){.wrap{width:min(100% - 30px,600px)}nav{display:none;position:absolute;top:76px;left:0;right:0;padding:22px;background:#111311;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.hero{padding:54px 0 40px}.hero-grid{grid-template-columns:1fr;gap:5px}.record-stage{min-height:300px}.record{width:min(290px,70vw)}.sticker{right:7%;bottom:5px}.section{padding:52px 0}.section-head{display:block}.sub{margin-top:15px}.cards,.members{grid-template-columns:1fr}.albums{grid-template-columns:repeat(2,1fr)}.feature,.agenda,.quiz{grid-template-columns:1fr}.feature-art{min-height:220px}.footer-grid{display:block}.footer-grid>div+div{margin-top:20px}}
+
+/* CENTRAL 3030 — direção editorial vintage clean */
+:root{--ink:#f4f0e6;--paper:#25251f;--muted:#77766d;--green:#66704b;--line:rgba(37,37,31,.16);--red:#c66b4d}
+body{background:var(--ink);color:var(--paper);font-family:'DM Sans',sans-serif}
+.topline{border-color:var(--line);background:#e9e3d6}.mono{color:#77766d}
+.ticker{color:var(--green)}
+header{background:rgba(244,240,230,.94);border-color:var(--line)}
+.brand{font-family:'Archivo Black',sans-serif;color:var(--paper);letter-spacing:-1.8px}
+.brand span{color:var(--red)}
+nav a{color:#55554d}nav a:hover{color:var(--red)}
+.menu{border-color:var(--line);color:var(--paper)}
+.hero{padding:82px 0 72px;background:#e9e3d6}
+.hero:after{color:rgba(102,112,75,.055);font-size:clamp(150px,24vw,310px)}
+h1,h2,.feature-copy h3,.card h3,.album strong,.member-info h3,.agenda-box h3,.challenge-item strong{font-family:'Archivo Black',sans-serif;color:var(--paper);letter-spacing:-.045em}
+h1 em{color:var(--red)}
+.intro,.feature-copy p,.card p,.member-info p,.agenda-box p,.challenge-intro,.challenge-item p{color:#6e6d63}
+.btn{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--paper);border-color:rgba(37,37,31,.35)}
+.record-stage{min-height:350px}
+.record{width:min(330px,70vw);background:repeating-radial-gradient(circle at center,#262720 0 2px,#393a32 3px 4px,#20211c 5px 7px);box-shadow:0 22px 45px #27251d25}
+.record:before{background:var(--red);border-color:#d7c4a4;box-shadow:inset 0 0 0 2px #9e5039}
+.record:after{color:#f4f0e6}
+.sticker{background:var(--red);color:#fff7eb}
+.section{border-color:var(--line)}
+.kicker,.text-link{color:var(--green)}
+.sub{color:#77766d}
+.feature{background:#e9e3d6;border:1px solid var(--line)}
+.feature-art{background:linear-gradient(145deg,#d2c8b5,#e9e3d6 70%)}
+.feature-art:before{color:#66704b22}
+.feature-copy{background:#e9e3d6}
+.card{background:#ebe5d9;border:1px solid var(--line)}
+.card .num{color:var(--red)}
+.album{background:#ebe5d9;border:1px solid var(--line)}
+.cover{background:#d5cbb8}
+.cover:before{background:repeating-radial-gradient(circle,#25251f 0 2px,#45463d 3px 4px);border-color:#f4f0e6}
+.cover:after{color:#f4f0e6}
+.album:nth-child(2n) .cover{background:#c58b6f}.album:nth-child(3n) .cover{background:#8c9880}
+.album strong{font-size:14px}
+.member{background:#ebe5d9;border:1px solid var(--line)}
+.portrait{background:linear-gradient(145deg,#c9bea9,#e4ddcf);color:#66704b}
+.member:nth-child(2) .portrait{background:linear-gradient(145deg,#c58b6f,#e6d6c6);color:#fff7eb}
+.member:nth-child(3) .portrait{background:linear-gradient(145deg,#9ba18b,#e2dfd2);color:#fff7eb}
+.tag{border-color:var(--line);color:var(--green)}
+.agenda-box{background:#ebe5d9;border-color:var(--line)}
+.quiz{background:#d7ddc5;color:var(--paper)}
+.quiz h2{color:var(--paper)}
+.quiz button{background:var(--paper);color:var(--ink)}
+.quiz-options button{background:#eef0e5;color:var(--paper);border-color:#aeb69a}
+.challenge-item{background:#ebe5d9;border-color:var(--line)}
+.challenge-item input{accent-color:var(--green)}
+.challenge-points{color:var(--red)}
+.challenge-side{background:#d7ddc5;color:var(--paper)}
+.challenge-side .mono{color:#66704b}
+.progress{background:#b4b99e}.progress span{background:var(--red)}
+.challenge-note{color:#66704b}
+.challenge-reset{border-color:#899273;color:var(--paper)}
+.challenge-reset:hover{background:#e8ebdc}
+.footer{border-color:var(--line)}
+.footer p{color:#77766d}.legal{color:#89877c}
+@media(max-width:760px){nav{background:#f4f0e6;border-color:var(--line)}}
+
 </style>
 </head>
 <body>
